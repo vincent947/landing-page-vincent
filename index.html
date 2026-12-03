@@ -209,6 +209,18 @@ body::before{background:#171F2B}
 .quote small{display:block;margin-top:10px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-ink)}
 @media (max-width:900px){.profile{grid-template-columns:1fr}.pcard{min-height:0;aspect-ratio:1/1}}
 
+.tl{list-style:none;margin:40px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:193px;top:10px;bottom:10px;width:2px;background:#D5DEDE}
+.tl-i{display:grid;grid-template-columns:172px 1fr;column-gap:44px;padding:0 0 30px;position:relative}
+.tl-i:last-child{padding-bottom:0}
+.tl-i::after{content:"";position:absolute;left:188px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--teal)}
+.tl-i.now::after{background:var(--teal);box-shadow:0 0 0 5px rgba(64,202,177,.2)}
+.tl-w{font:700 15px/1.6 var(--name);letter-spacing:.04em;color:var(--teal-ink);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tl-b{display:flex;flex-direction:column;gap:4px;max-width:760px}
+.tl-b h3{font:700 18px/1.35 var(--sans);color:var(--slate)}
+.tl-o{font-size:14px;font-weight:600;color:var(--muted)}
+.tl-b p{font-size:15px;line-height:1.6;margin-top:2px}
+@media (max-width:760px){.tl::before{left:5px}.tl-i{grid-template-columns:1fr;row-gap:6px;padding-left:30px}.tl-i::after{left:0}.tl-w{text-align:left}}
 .xp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .job{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
 .job .when{font:700 13px var(--sans);letter-spacing:.06em;color:var(--teal-ink);font-variant-numeric:tabular-nums}
@@ -341,7 +353,7 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
       </article>
       <article class="tcard">
         <div class="co"><b data-i="tc3_s">Conseil, leasing &amp; digital</b></div>
-        <p class="fig">2012</p>
+        <p class="fig">2011</p>
         <p data-i="tc3_p">Fondation d'un groupe : une holding de conseil en stratégie et deux filiales, l'une en transformation des modèles économiques et leasing, l'autre en transformation et marketing digital, avec la création d'une plateforme SaaS de financement.</p>
         <p class="foot" data-i="tc3_f">Paris et Londres</p>
       </article>
@@ -451,11 +463,15 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
         <div class="quote"><span data-i="q">« Je transmets uniquement ce que j'ai testé en conditions réelles. »</span><small>Vincent Grzeziczak</small></div>
       </div>
     </div>
-    <div class="xp" style="margin-top:16px">
-      <article class="job"><span class="when">2024 - 2025</span><h3 data-i="j1_t">Partner, International Expansion</h3><span class="org">Loewe Technology · Abu Dhabi</span><p class="d" data-i="j1_d">Lancement de la marque allemande d'électronique premium aux Émirats et en Arabie saoudite.</p></article>
-      <article class="job"><span class="when">2018 - 2024</span><h3 data-i="j2_t">Managing Partner, comité exécutif</h3><span class="org">Logiq Digital · Swan Paris</span><p class="d" data-i="j2_d">Transformation digitale stratégique et opérationnelle des clients, en France et à l'international.</p></article>
-      <article class="job"><span class="when">2020 - 2024</span><h3 data-i="j3_t">Fondateur, plateforme SaaS de financement B2B</h3><span class="org">Grezy Partners · Londres</span><p class="d" data-i="j3_d">Architecte d'une plateforme digitale dédiée aux sociétés de leasing.</p></article>
-    </div>
+    <ol class="tl">
+      <li class="tl-i now"><span class="tl-w" data-i="j1_w">2026 - aujourd'hui</span><div class="tl-b"><h3 data-i="j1_t">Co-fondateur &amp; CEO</h3><span class="tl-o" data-i="j1_o">UPLease International · Belgique</span><p data-i="j1_d">Plateforme captive de financement d'équipements : leasing, location longue durée, Pay Per Use.</p></div></li>
+      <li class="tl-i"><span class="tl-w">2024 - 2025</span><div class="tl-b"><h3 data-i="j2_t">Partner, International Expansion</h3><span class="tl-o" data-i="j2_o">Loewe Technology · Abu Dhabi</span><p data-i="j2_d">Lancement de la marque allemande d'électronique premium aux Émirats et en Arabie saoudite.</p></div></li>
+      <li class="tl-i"><span class="tl-w">2020 - 2024</span><div class="tl-b"><h3 data-i="j3_t">Fondateur, plateforme SaaS de financement B2B</h3><span class="tl-o" data-i="j3_o">Grezy Partners · Londres</span><p data-i="j3_d">Conception et pilotage d'une plateforme digitale dédiée aux sociétés de leasing.</p></div></li>
+      <li class="tl-i"><span class="tl-w">2018 - 2024</span><div class="tl-b"><h3 data-i="j4_t">Managing Partner, comité exécutif</h3><span class="tl-o" data-i="j4_o">Logiq Digital · Swan Paris</span><p data-i="j4_d">Transformation digitale stratégique et opérationnelle des clients, en France et à l'international.</p></div></li>
+      <li class="tl-i"><span class="tl-w">2011 - 2023</span><div class="tl-b"><h3 data-i="j5_t">CEO, leasing B2B et financements structurés</h3><span class="tl-o" data-i="j5_o">Logiq Finance · Paris</span><p data-i="j5_d">Direction générale pendant 12 ans : programmes de financement pour fournisseurs et industriels, transformation des modèles économiques et financiers. Directeur conseil de 2012 à 2020.</p></div></li>
+      <li class="tl-i"><span class="tl-w">2008 - 2011</span><div class="tl-b"><h3 data-i="j6_t">Directeur, financement d'équipements et lancement de marché</h3><span class="tl-o" data-i="j6_o">AssetLease Middle East · Dubaï</span><p data-i="j6_d">Création de la structure locale, partenariats bancaires et déploiement du leasing B2B avec les grands acteurs technologiques.</p></div></li>
+      <li class="tl-i"><span class="tl-w">2002 - 2008</span><div class="tl-b"><h3 data-i="j7_t">Fondateur &amp; CEO</h3><span class="tl-o" data-i="j7_o">Atlease Finance · Paris</span><p data-i="j7_d">Structuration et financement de grands projets de systèmes d'information : data centers, réseaux, intégration logicielle.</p></div></li>
+    </ol>
   </div>
 </section>
 
@@ -582,9 +598,7 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
     pf3:"<strong>Leadership:</strong> general management, executive committees, design of digital platforms and B2B business models.",
     pf4:"<strong>Languages:</strong> French (native), English (fluent).",
     q:"“I only pass on what I have tested in real conditions.”",
-    j1_t:"Partner, International Expansion", j1_d:"Launched the German premium electronics brand in the UAE and Saudi Arabia.",
-    j2_t:"Managing Partner, Executive Committee", j2_d:"Strategic and operational digital transformation of clients in France and abroad.",
-    j3_t:"Founder, B2B financing SaaS platform", j3_d:"Architect of a digital platform for leasing companies.",
+    j1_w:"2026 - today",j1_t:"Co-Founder & CEO",j1_o:"UPLease International · Belgium",j1_d:"Captive equipment finance platform: leasing, long-term rental, Pay Per Use.",j2_t:"Partner, International Expansion",j2_o:"Loewe Technology · Abu Dhabi",j2_d:"Launched the German premium electronics brand in the UAE and Saudi Arabia.",j3_t:"Founder, B2B financing SaaS platform",j3_o:"Grezy Partners · London",j3_d:"Designed and led a digital platform for leasing companies.",j4_t:"Managing Partner, Executive Committee",j4_o:"Logiq Digital · Swan Paris",j4_d:"Strategic and operational digital transformation of clients in France and abroad.",j5_t:"CEO, B2B leasing and structured finance",j5_o:"Logiq Finance · Paris",j5_d:"Led the company for 12 years: financing programmes for suppliers and industrial players, transformation of business and financial models. Consulting Director from 2012 to 2020.",j6_t:"Director, equipment finance and market launch",j6_o:"AssetLease Middle East · Dubai",j6_d:"Set up the local entity, built bank partnerships and rolled out B2B leasing with major technology vendors.",j7_t:"Founder & CEO",j7_o:"Atlease Finance · Paris",j7_d:"Structuring and financing large information systems projects: data centres, networks, software integration.",
     fq_t:"Frequently asked questions",
     q1:"When should you call on Vincent?", a1:"When a B2B company needs to reach the next stage: accelerate growth, open a new market, transform its business model or structure its organisation.",
     q2:"Who do you work with?", a2:"Founders, executives, shareholders and leadership teams of B2B companies in industry, technology, services and distribution.",

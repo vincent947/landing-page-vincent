@@ -10,7 +10,7 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:title" content="Vincent Grzeziczak | Entrepreneur, stratégie et croissance B2B">
-<meta property="og:description" content="Entreprendre, diriger, ouvrir de nouveaux marchés. 25+ ans à créer et transformer des entreprises B2B en Europe et au Moyen-Orient.">
+<meta property="og:description" content="Entreprendre, diriger, transformer les modèles économiques. 25+ ans à créer et transformer des entreprises B2B en Europe et au Moyen-Orient.">
 <meta property="og:image" content="https://www.grzeziczak.com/portrait-hd.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="1600">
@@ -18,7 +18,7 @@
 <meta property="og:url" content="https://www.grzeziczak.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vincent Grzeziczak | Entrepreneur, stratégie et croissance B2B">
-<meta name="twitter:description" content="Entreprendre, diriger, ouvrir de nouveaux marchés.">
+<meta name="twitter:description" content="Entreprendre, diriger, transformer les modèles économiques.">
 <meta name="twitter:image" content="https://www.grzeziczak.com/portrait-hd.jpg">
 <meta name="theme-color" content="#171F2B">
 <link rel="canonical" href="https://www.grzeziczak.com/">
@@ -163,21 +163,27 @@ body::before{background:#171F2B}
 .wcard p{font-size:16px;line-height:1.6}
 @media (max-width:960px){.why{grid-template-columns:1fr;gap:28px}}
 
-.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.offers{row-gap:0}.offers>.offer:nth-child(n+3){margin-top:16px}
-.offer{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:30px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:14px;align-content:start}
-.offer .o-n{font:700 14px var(--sans);letter-spacing:.08em;color:var(--teal-ink)}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.offers{row-gap:0}
+.offer{background:#F2F6F6;border:0;border-radius:var(--r-lg);padding:32px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:14px;align-content:start}
+.offer.o2{background:#E4F4EF}
+.o-top{display:flex;align-items:center;justify-content:space-between}
+.o-ic{width:48px;height:48px;border-radius:14px;background:#fff;display:inline-flex;align-items:center;justify-content:center}
+.o-ic svg{width:24px;height:24px;fill:none;stroke:var(--teal-deep);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.offer.dark .o-ic{background:rgba(64,202,177,.14)}.offer.dark .o-ic svg{stroke:var(--teal)}
+.offer .o-n{font:700 28px/1 var(--name);letter-spacing:.02em;color:rgba(46,58,75,.18)}
+.offer.dark .o-n{color:rgba(255,255,255,.16)}
 .offer h3{font:700 21px/1.25 var(--sans);color:var(--slate)}
 .offer p{font-size:15px}
 .offer dl{display:contents;margin:0}
-.offer dl>div:first-child{border-top:1px solid var(--line);padding-top:18px;margin-top:6px}
+.offer dl>div:first-child{border-top:1px solid rgba(46,58,75,.12);padding-top:18px;margin-top:6px}
 .offer dt{font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .offer dd{margin:2px 0 0;font-size:14px;color:var(--slate);font-weight:500}
 .offer.dark{background:var(--slate);border-color:var(--slate);color:#D5DCE4}
-.offer.dark h3,.offer.dark dd{color:#fff}.offer.dark .o-n{color:var(--teal)}.offer.dark dt{color:#AEB8C4}.offer.dark dl>div:first-child{border-color:rgba(255,255,255,.14)}
+.offer.dark h3,.offer.dark dd{color:#fff}.offer.dark dt{color:#AEB8C4}.offer.dark dl>div:first-child{border-color:rgba(255,255,255,.14)}
 .offers-foot{margin-top:16px;background:var(--bg);border-radius:var(--r-lg);padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
 .offers-foot p{font-size:15px;max-width:64ch}.offers-foot strong{color:var(--slate)}
-@media (max-width:960px){.offers{grid-template-columns:1fr;row-gap:16px}.offers>.offer:nth-child(n+3){margin-top:0}.offer{display:flex;flex-direction:column;grid-row:auto}}
+@media (max-width:960px){.offers{grid-template-columns:1fr;row-gap:16px}.offer{display:flex;flex-direction:column;grid-row:auto}}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.5vw,48px);position:relative}
 .steps::before{content:"";position:absolute;top:23px;left:24px;right:calc((100% - 2*clamp(24px,3.5vw,48px))/3 - 24px);height:2px;background:linear-gradient(90deg,#84D3C2,var(--teal-deep))}
 .step{position:relative;display:flex;flex-direction:column;gap:10px}
@@ -288,8 +294,8 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
   <div class="wrap hero-in">
     <div class="hero-l">
       <span class="badge rise"><i>CEO</i><span data-i="h_badge">Co-fondateur · UPLease International</span></span>
-      <h1 class="rise d1" data-i="h_t" data-html>Entreprendre, diriger, <em>ouvrir de nouveaux marchés.</em></h1>
-      <p class="lead rise d2" data-i="h_l">Entrepreneur et investisseur, je crée, développe et transforme des entreprises B2B depuis plus de 25 ans. J'accompagne les dirigeants sur leur stratégie, leurs modèles de croissance et leur développement international.</p>
+      <h1 class="rise d1" data-i="h_t" data-html>Entreprendre, diriger, <em>transformer les modèles économiques.</em></h1>
+      <p class="lead rise d2" data-i="h_l">Entrepreneur et investisseur, je crée, développe et transforme des entreprises B2B depuis plus de 25 ans. J'accompagne les dirigeants sur leur stratégie, leur modèle économique et leur croissance.</p>
       <div class="pill-cta rise d3"><span>vincent@grzeziczak.com</span><a class="btn btn-teal" href="#rdv"><span data-i="h_c1">Prendre rendez-vous</span><span class="arrow-i" aria-hidden="true">→</span></a></div>
       <p class="note rise d4" data-i="h_n" data-html>Stratégie, conseil et board advisory. <a href="#track">Voir les réalisations</a> · <a href="https://www.linkedin.com/in/vincent-grzeziczak-11324b1a">LinkedIn ↗</a></p>
     </div>
@@ -378,8 +384,8 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
       <p class="r" data-i="iv_r">Un nombre limité d'engagements, toujours en lien direct avec la direction générale.</p>
     </div>
     <div class="offers">
-      <article class="offer">
-        <span class="o-n">01</span>
+      <article class="offer o1">
+        <div class="o-top"><span class="o-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span><span class="o-n">01</span></div>
         <h3 data-i="o1_t">Board advisory et accompagnement du dirigeant</h3>
         <p data-i="o1_d">Un regard d'entrepreneur au conseil ou au comité stratégique, et un sparring partner pour le CEO sur les décisions qui engagent l'entreprise.</p>
         <dl>
@@ -387,8 +393,8 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
           <div><dt data-i="o_fmt">Format</dt><dd data-i="o1_m">Engagement dans la durée, quelques jours par mois</dd></div>
         </dl>
       </article>
-      <article class="offer">
-        <span class="o-n">02</span>
+      <article class="offer o2">
+        <div class="o-top"><span class="o-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M6 15l4-4 3 3 5-6"/><path d="M15 8h3v3"/></svg></span><span class="o-n">02</span></div>
         <h3 data-i="o2_t">Mission stratégique</h3>
         <p data-i="o2_d">Repositionnement, transformation du modèle économique, organisation et gouvernance, plan de croissance : de la décision jusqu'au pilotage de l'exécution.</p>
         <dl>
@@ -397,16 +403,7 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
         </dl>
       </article>
       <article class="offer dark">
-        <span class="o-n">03</span>
-        <h3 data-i="o3_t">Ouverture de nouveaux marchés</h3>
-        <p data-i="o3_d">Implantation et développement à l'international, partenariats stratégiques et distribution, avec une expérience terrain en Europe et au Moyen-Orient.</p>
-        <dl>
-          <div><dt data-i="o_for">Pour qui</dt><dd data-i="o3_f">Entreprises qui se lancent sur un nouveau marché</dd></div>
-          <div><dt data-i="o_fmt">Format</dt><dd data-i="o3_m">Étude, lancement et accompagnement sur le terrain</dd></div>
-        </dl>
-      </article>
-      <article class="offer">
-        <span class="o-n">04</span>
+        <div class="o-top"><span class="o-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v4c0 1.5 2.5 3 5 3s5-1.5 5-3v-4"/><path d="M21 9v5"/></svg></span><span class="o-n">03</span></div>
         <h3 data-i="o4_t">Programme exécutif</h3>
         <p data-i="o4_d">Former les équipes de direction des industriels à structurer leur stratégie B2B et leur go-to-market, et à intégrer le financement dans leur offre : bundle produits et services, passage du CAPEX à l'OPEX.</p>
         <dl>
@@ -430,8 +427,8 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
     </div>
     <ol class="steps">
       <li class="step"><span class="dot" aria-hidden="true">1</span><h3 data-i="m1_t">Vision &amp; stratégie</h3><span class="verb" data-i="m1_s">Décider où aller</span><span class="k" data-i="m1_k">Positionnement et marchés</span><p data-i="m1_d">Marchés à conquérir, positionnement, avantage concurrentiel, croissance organique ou externe, allocation du capital.</p><p class="deliv" data-i="m1_l" data-html><strong>Résultat :</strong> une feuille de route stratégique partagée par la direction.</p></li>
-      <li class="step"><span class="dot" aria-hidden="true">2</span><h3 data-i="m2_t">Modèle &amp; organisation</h3><span class="verb" data-i="m2_s">Structurer pour croître</span><span class="k" data-i="m2_k">Modèle économique et organisation</span><p data-i="m2_d">Revenus récurrents, offre et pricing, organisation, gouvernance et partenariats stratégiques.</p><p class="deliv" data-i="m2_l" data-html><strong>Résultat :</strong> un modèle économique et une organisation prêts à passer à l'échelle.</p></li>
-      <li class="step"><span class="dot" aria-hidden="true">3</span><h3 data-i="m3_t">Exécution &amp; expansion</h3><span class="verb" data-i="m3_s">Déployer sur le terrain</span><span class="k" data-i="m3_k">Go-to-market et international</span><p data-i="m3_d">Lancement de marchés, partenariats stratégiques, équipes et pilotage de la performance, en France comme à l'international.</p><p class="deliv" data-i="m3_l" data-html><strong>Résultat :</strong> une croissance mesurable, pilotée par des indicateurs clairs.</p></li>
+      <li class="step"><span class="dot" aria-hidden="true">2</span><h3 data-i="m2_t">Modèle &amp; organisation</h3><span class="verb" data-i="m2_s">Structurer pour croître</span><span class="k" data-i="m2_k">Modèle économique et financement</span><p data-i="m2_d">Revenus récurrents, offre et pricing, modèles de financement de l'offre, organisation et gouvernance.</p><p class="deliv" data-i="m2_l" data-html><strong>Résultat :</strong> un modèle économique et une organisation prêts à passer à l'échelle.</p></li>
+      <li class="step"><span class="dot" aria-hidden="true">3</span><h3 data-i="m3_t">Exécution &amp; performance</h3><span class="verb" data-i="m3_s">Déployer sur le terrain</span><span class="k" data-i="m3_k">Go-to-market et pilotage</span><p data-i="m3_d">Déploiement de l'offre, partenariats stratégiques, équipes et pilotage de la performance commerciale.</p><p class="deliv" data-i="m3_l" data-html><strong>Résultat :</strong> une croissance mesurable, pilotée par des indicateurs clairs.</p></li>
     </ol>
   </div>
 </section>
@@ -471,8 +468,8 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
     <div>
       <details><summary><span data-i="q1">Dans quels cas faire appel à Vincent ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a1">Lorsqu'une entreprise B2B doit franchir un cap : accélérer sa croissance, ouvrir un nouveau marché, transformer son modèle économique ou structurer son organisation.</p></details>
       <details><summary><span data-i="q2">Avec qui travaillez-vous ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a2">Fondateurs, dirigeants, actionnaires et comités de direction d'entreprises B2B, dans l'industrie, la technologie, les services et la distribution.</p></details>
-      <details><summary><span data-i="q3">Sous quelle forme intervenez-vous ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a3">Conseil stratégique, board advisory, accompagnement de projets de croissance ou d'expansion internationale, et programme exécutif pour les équipes de direction, toujours en lien direct avec la direction.</p></details>
-      <details><summary><span data-i="q4">Intervenez-vous à l'international ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a4">Oui. J'ai créé et dirigé des activités en Europe et au Moyen-Orient, en français comme en anglais.</p></details>
+      <details><summary><span data-i="q3">Sous quelle forme intervenez-vous ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a3">Conseil stratégique, board advisory, accompagnement de projets de croissance, et programme exécutif pour les équipes de direction, toujours en lien direct avec la direction.</p></details>
+      <details><summary><span data-i="q4">Intervenez-vous à l'international ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a4">Oui. J'ai créé et dirigé des activités en Europe et au Moyen-Orient, en français comme en anglais. J'accompagne des entreprises européennes, y compris dans leurs projets à l'international.</p></details>
       <details><summary><span data-i="q5">Quel est le lien avec UPLease ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a5">UPLease International est l'entreprise que j'ai cofondée avec un groupe industriel international actif dans l'aviation et la fabrication d'équipements, et que je dirige. Plateforme captive de financement, elle propose aux opérateurs du leasing, de la location longue durée et du Pay Per Use pour leurs équipements spécialisés. Les entreprises que j'accompagne peuvent, si elles le souhaitent, financer leurs projets avec UPLease et son écosystème financier.</p></details>
     </div>
   </div>
@@ -552,8 +549,8 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
     n1:"About", n2:"Track record", n3:"Method", n4:"Career", cta:"Book a meeting",
     n1b:"About", n2b:"Track record", n3b:"Method", n4b:"Career",
     h_badge:"Co-founder · UPLease International",
-    h_t:"Building companies, leading teams, <em>opening new markets.</em>",
-    h_l:"Entrepreneur and investor, I have built, scaled and transformed B2B companies for more than 25 years. I support leaders on their strategy, growth models and international expansion.",
+    h_t:"Building companies, leading teams, <em>transforming business models.</em>",
+    h_l:"Entrepreneur and investor, I have built, scaled and transformed B2B companies for more than 25 years. I support leaders on their strategy, business model and growth.",
     h_c1:"Book a meeting", h_n:"Strategy, advisory and board roles. <a href=\"#track\">See the track record</a> · <a href=\"https://www.linkedin.com/in/vincent-grzeziczak-11324b1a\">LinkedIn ↗</a>",
     f1:"years", f2:"companies founded", f3:"continents",
     a_e:"About", a_t:"Entrepreneurship means <span class=\"hl\">turning vision into results.</span>",
@@ -572,13 +569,13 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
     o_for:"For", o_fmt:"Format",
     o1_t:"Board advisory and executive support", o1_d:"An entrepreneur's perspective on the board or strategy committee, and a sparring partner for the CEO on decisions that shape the company.", o1_f:"Founders, CEOs, shareholders", o1_m:"Long-term engagement, a few days per month",
     o2_t:"Strategic engagement", o2_d:"Repositioning, business model transformation, organisation and governance, growth plan: from the decision through to steering execution.", o2_f:"B2B companies facing a step change", o2_m:"3 to 6 month engagement, roadmap and steering",
-    o3_t:"Opening new markets", o3_d:"International set-up and expansion, strategic partnerships and distribution, with hands-on experience in Europe and the Middle East.", o3_f:"Companies entering a new market", o3_m:"Assessment, launch and on-the-ground support",o4_t:"Executive programme",o4_d:"Training industrial leadership teams to structure their B2B strategy and go-to-market, and to build financing into their offer: product and service bundles, shifting from CAPEX to OPEX.",o4_f:"Industrial companies and equipment manufacturers, executive committees",o4_m:"6 modules, 4-hour sessions, 30-day action plan",
+    o4_t:"Executive programme",o4_d:"Training industrial leadership teams to structure their B2B strategy and go-to-market, and to build financing into their offer: product and service bundles, shifting from CAPEX to OPEX.",o4_f:"Industrial companies and equipment manufacturers, executive committees",o4_m:"6 modules, 4-hour sessions, 30-day action plan",
     iv_c:"<strong>Talks and speaking:</strong> entrepreneurship, B2B growth strategy, international expansion.", iv_b:"Book a meeting",
     m_e:"Method", m_t:"Decide → Structure → Deploy", m_r:"Three levers to turn an ambition into lasting growth.",
-    m1_t:"Vision & strategy", m1_s:"Decide where to go", m2_t:"Model & organisation", m2_s:"Structure to grow", m3_t:"Execution & expansion", m3_s:"Deploy on the ground",
+    m1_t:"Vision & strategy", m1_s:"Decide where to go", m2_t:"Model & organisation", m2_s:"Structure to grow", m3_t:"Execution & performance", m3_s:"Deploy on the ground",
     m1_k:"Positioning and markets", m1_d:"Markets to win, positioning, competitive advantage, organic or external growth, capital allocation.", m1_l:"<strong>Outcome:</strong> a strategic roadmap shared by the leadership team.",
-    m2_k:"Business model and organisation", m2_d:"Recurring revenue, offer and pricing, organisation, governance and strategic partnerships.", m2_l:"<strong>Outcome:</strong> a business model and organisation ready to scale.",
-    m3_k:"Go-to-market and international", m3_d:"Market launches, strategic partnerships, teams and performance management, in France and abroad.", m3_l:"<strong>Outcome:</strong> measurable growth, steered by clear indicators.",
+    m2_k:"Business model and financing", m2_d:"Recurring revenue, offer and pricing, financing models for the offer, organisation and governance.", m2_l:"<strong>Outcome:</strong> a business model and organisation ready to scale.",
+    m3_k:"Go-to-market and steering", m3_d:"Rolling out the offer, strategic partnerships, teams and sales performance management.", m3_l:"<strong>Outcome:</strong> measurable growth, steered by clear indicators.",
     p_e:"Career", p_cap:"Co-Founder · Investor · CEO UPLease International", p_t:"25 years as an entrepreneur",
     pf1:"<strong>Entrepreneur &amp; investor:</strong> structuring and transforming B2B business models, in Europe and internationally.",
     pf2:"<strong>Expertise:</strong> growth strategy, B2B go-to-market, international expansion, transformation and operational performance.",
@@ -591,8 +588,8 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
     fq_t:"Frequently asked questions",
     q1:"When should you call on Vincent?", a1:"When a B2B company needs to reach the next stage: accelerate growth, open a new market, transform its business model or structure its organisation.",
     q2:"Who do you work with?", a2:"Founders, executives, shareholders and leadership teams of B2B companies in industry, technology, services and distribution.",
-    q3:"How do you work?", a3:"Strategic advisory, board advisory, support for growth or international expansion projects, and an executive programme for leadership teams, always in direct contact with leadership.",
-    q4:"Do you work internationally?", a4:"Yes. I have built and led businesses in Europe and the Middle East, in French and in English.",
+    q3:"How do you work?", a3:"Strategic advisory, board advisory, support for growth projects, and an executive programme for leadership teams, always in direct contact with leadership.",
+    q4:"Do you work internationally?", a4:"Yes. I have built and led businesses in Europe and the Middle East, in French and in English. I work with European companies, including on their international projects.",
     q5:"What is the link with UPLease?", a5:"UPLease International is the company I co-founded with an international industrial group active in aviation and equipment manufacturing, and which I lead. As a captive finance platform, it offers operators leasing, long-term rental and Pay Per Use for their specialised equipment. The companies I work with can, if they wish, finance their projects with UPLease and its financial ecosystem.",
     c_t:"A market to open? <span class=\"hl\">Let's talk.</span>", c_p:"A growth project, a new market to open, a business model to transform, a partnership or a board role.",  c_mail:"Send an email", c_call:"Call", m_contact:"Book a call", r_e:"Meeting", r_t:"Book a 30-minute call", r_p:"Pick a slot directly in my calendar. You will receive the confirmation and the video call link by email.", r_fb:"Open the booking calendar", cg_t:"Booking calendar", cg_d:"The calendar is provided by Calendly, which sets cookies. It only loads at your request. <a href=\"confidentialite.html#cookies\">Learn more</a>", cg_b:"Show available slots", cg_o:"Open on Calendly ↗", ft_ml:"Legal notice", ft_pc:"Privacy and cookies",
     ft_p:"Strategy, advisory and support for B2B leaders.", ft2:"Company", ft_b:"Paris · Brussels · Edinburgh"

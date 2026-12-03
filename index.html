@@ -163,8 +163,8 @@ body::before{background:#171F2B}
 .wcard p{font-size:16px;line-height:1.6}
 @media (max-width:960px){.why{grid-template-columns:1fr;gap:28px}}
 
-.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.offers{row-gap:0}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.offers{row-gap:0}.offers>.offer:nth-child(n+3){margin-top:16px}
 .offer{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:30px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:14px;align-content:start}
 .offer .o-n{font:700 14px var(--sans);letter-spacing:.08em;color:var(--teal-ink)}
 .offer h3{font:700 21px/1.25 var(--sans);color:var(--slate)}
@@ -177,7 +177,7 @@ body::before{background:#171F2B}
 .offer.dark h3,.offer.dark dd{color:#fff}.offer.dark .o-n{color:var(--teal)}.offer.dark dt{color:#AEB8C4}.offer.dark dl>div:first-child{border-color:rgba(255,255,255,.14)}
 .offers-foot{margin-top:16px;background:var(--bg);border-radius:var(--r-lg);padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
 .offers-foot p{font-size:15px;max-width:64ch}.offers-foot strong{color:var(--slate)}
-@media (max-width:960px){.offers{grid-template-columns:1fr;row-gap:16px}.offer{display:flex;flex-direction:column;grid-row:auto}}
+@media (max-width:960px){.offers{grid-template-columns:1fr;row-gap:16px}.offers>.offer:nth-child(n+3){margin-top:0}.offer{display:flex;flex-direction:column;grid-row:auto}}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.5vw,48px);position:relative}
 .steps::before{content:"";position:absolute;top:23px;left:24px;right:calc((100% - 2*clamp(24px,3.5vw,48px))/3 - 24px);height:2px;background:linear-gradient(90deg,#84D3C2,var(--teal-deep))}
 .step{position:relative;display:flex;flex-direction:column;gap:10px}
@@ -405,6 +405,15 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
           <div><dt data-i="o_fmt">Format</dt><dd data-i="o3_m">Étude, lancement et accompagnement sur le terrain</dd></div>
         </dl>
       </article>
+      <article class="offer">
+        <span class="o-n">04</span>
+        <h3 data-i="o4_t">Programme exécutif</h3>
+        <p data-i="o4_d">Former les équipes de direction des industriels à structurer leur stratégie B2B et leur go-to-market, et à intégrer le financement dans leur offre : bundle produits et services, passage du CAPEX à l'OPEX.</p>
+        <dl>
+          <div><dt data-i="o_for">Pour qui</dt><dd data-i="o4_f">Industriels et fabricants d'équipements, comités de direction</dd></div>
+          <div><dt data-i="o_fmt">Format</dt><dd data-i="o4_m">6 modules, sessions de 4 heures, plan d'action à 30 jours</dd></div>
+        </dl>
+      </article>
     </div>
     <div class="offers-foot">
       <p data-i="iv_c" data-html><strong>Conférences et prises de parole :</strong> entrepreneuriat, stratégie de croissance B2B, développement international.</p>
@@ -462,9 +471,9 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
     <div>
       <details><summary><span data-i="q1">Dans quels cas faire appel à Vincent ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a1">Lorsqu'une entreprise B2B doit franchir un cap : accélérer sa croissance, ouvrir un nouveau marché, transformer son modèle économique ou structurer son organisation.</p></details>
       <details><summary><span data-i="q2">Avec qui travaillez-vous ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a2">Fondateurs, dirigeants, actionnaires et comités de direction d'entreprises B2B, dans l'industrie, la technologie, les services et la distribution.</p></details>
-      <details><summary><span data-i="q3">Sous quelle forme intervenez-vous ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a3">Conseil stratégique, board advisory et accompagnement de projets de croissance ou d'expansion internationale, toujours en lien direct avec la direction.</p></details>
+      <details><summary><span data-i="q3">Sous quelle forme intervenez-vous ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a3">Conseil stratégique, board advisory, accompagnement de projets de croissance ou d'expansion internationale, et programme exécutif pour les équipes de direction, toujours en lien direct avec la direction.</p></details>
       <details><summary><span data-i="q4">Intervenez-vous à l'international ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a4">Oui. J'ai créé et dirigé des activités en Europe et au Moyen-Orient, en français comme en anglais.</p></details>
-      <details><summary><span data-i="q5">Quel est le lien avec UPLease ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a5">UPLease International est l'entreprise que j'ai cofondée avec un groupe industriel international actif dans l'aviation et la fabrication d'équipements, et que je dirige. Plateforme captive de financement, elle propose aux opérateurs du leasing, de la location longue durée et du Pay Per Use pour leurs équipements spécialisés.</p></details>
+      <details><summary><span data-i="q5">Quel est le lien avec UPLease ?</span><span class="pm" aria-hidden="true">+</span></summary><p data-i="a5">UPLease International est l'entreprise que j'ai cofondée avec un groupe industriel international actif dans l'aviation et la fabrication d'équipements, et que je dirige. Plateforme captive de financement, elle propose aux opérateurs du leasing, de la location longue durée et du Pay Per Use pour leurs équipements spécialisés. Les entreprises que j'accompagne peuvent, si elles le souhaitent, financer leurs projets avec UPLease et son écosystème financier.</p></details>
     </div>
   </div>
 </section>
@@ -563,7 +572,7 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
     o_for:"For", o_fmt:"Format",
     o1_t:"Board advisory and executive support", o1_d:"An entrepreneur's perspective on the board or strategy committee, and a sparring partner for the CEO on decisions that shape the company.", o1_f:"Founders, CEOs, shareholders", o1_m:"Long-term engagement, a few days per month",
     o2_t:"Strategic engagement", o2_d:"Repositioning, business model transformation, organisation and governance, growth plan: from the decision through to steering execution.", o2_f:"B2B companies facing a step change", o2_m:"3 to 6 month engagement, roadmap and steering",
-    o3_t:"Opening new markets", o3_d:"International set-up and expansion, strategic partnerships and distribution, with hands-on experience in Europe and the Middle East.", o3_f:"Companies entering a new market", o3_m:"Assessment, launch and on-the-ground support",
+    o3_t:"Opening new markets", o3_d:"International set-up and expansion, strategic partnerships and distribution, with hands-on experience in Europe and the Middle East.", o3_f:"Companies entering a new market", o3_m:"Assessment, launch and on-the-ground support",o4_t:"Executive programme",o4_d:"Training industrial leadership teams to structure their B2B strategy and go-to-market, and to build financing into their offer: product and service bundles, shifting from CAPEX to OPEX.",o4_f:"Industrial companies and equipment manufacturers, executive committees",o4_m:"6 modules, 4-hour sessions, 30-day action plan",
     iv_c:"<strong>Talks and speaking:</strong> entrepreneurship, B2B growth strategy, international expansion.", iv_b:"Book a meeting",
     m_e:"Method", m_t:"Decide → Structure → Deploy", m_r:"Three levers to turn an ambition into lasting growth.",
     m1_t:"Vision & strategy", m1_s:"Decide where to go", m2_t:"Model & organisation", m2_s:"Structure to grow", m3_t:"Execution & expansion", m3_s:"Deploy on the ground",
@@ -582,9 +591,9 @@ footer{padding-block:clamp(56px,7vw,96px) 32px}
     fq_t:"Frequently asked questions",
     q1:"When should you call on Vincent?", a1:"When a B2B company needs to reach the next stage: accelerate growth, open a new market, transform its business model or structure its organisation.",
     q2:"Who do you work with?", a2:"Founders, executives, shareholders and leadership teams of B2B companies in industry, technology, services and distribution.",
-    q3:"How do you work?", a3:"Strategic advisory, board advisory and support for growth or international expansion projects, always in direct contact with leadership.",
+    q3:"How do you work?", a3:"Strategic advisory, board advisory, support for growth or international expansion projects, and an executive programme for leadership teams, always in direct contact with leadership.",
     q4:"Do you work internationally?", a4:"Yes. I have built and led businesses in Europe and the Middle East, in French and in English.",
-    q5:"What is the link with UPLease?", a5:"UPLease International is the company I co-founded with an international industrial group active in aviation and equipment manufacturing, and which I lead. As a captive finance platform, it offers operators leasing, long-term rental and Pay Per Use for their specialised equipment.",
+    q5:"What is the link with UPLease?", a5:"UPLease International is the company I co-founded with an international industrial group active in aviation and equipment manufacturing, and which I lead. As a captive finance platform, it offers operators leasing, long-term rental and Pay Per Use for their specialised equipment. The companies I work with can, if they wish, finance their projects with UPLease and its financial ecosystem.",
     c_t:"A market to open? <span class=\"hl\">Let's talk.</span>", c_p:"A growth project, a new market to open, a business model to transform, a partnership or a board role.",  c_mail:"Send an email", c_call:"Call", m_contact:"Book a call", r_e:"Meeting", r_t:"Book a 30-minute call", r_p:"Pick a slot directly in my calendar. You will receive the confirmation and the video call link by email.", r_fb:"Open the booking calendar", cg_t:"Booking calendar", cg_d:"The calendar is provided by Calendly, which sets cookies. It only loads at your request. <a href=\"confidentialite.html#cookies\">Learn more</a>", cg_b:"Show available slots", cg_o:"Open on Calendly ↗", ft_ml:"Legal notice", ft_pc:"Privacy and cookies",
     ft_p:"Strategy, advisory and support for B2B leaders.", ft2:"Company", ft_b:"Paris · Brussels · Edinburgh"
   };
